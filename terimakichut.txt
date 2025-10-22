@@ -1,0 +1,28 @@
+wlo1: connected to Zubair GB TP-link
+	"Realtek RTL8723DE"
+	wifi (rtw_8723de), 9C:30:5B:DF:EA:6D, hw, mtu 1500
+	ip4 default
+	inet4 192.168.0.229/24
+	route4 192.168.0.0/24 metric 600
+	route4 default via 192.168.0.1 metric 600
+	inet6 fe80::9e30:5bff:fedf:ea6d/64
+	route6 fe80::/64 metric 1024
+
+lo: connected (externally) to lo
+	"lo"
+	loopback (unknown), 00:00:00:00:00:00, sw, mtu 65536
+	inet4 127.0.0.1/8
+	inet6 ::1/128
+
+eno1: unavailable
+	"Realtek RTL8111/8168/8211/8411"
+	ethernet (r8169), 10:E7:C6:7F:04:77, hw, mtu 1500
+
+DNS configuration:
+	servers: 192.168.0.1
+	interface: wlo1
+
+Use "nmcli device show" to get complete information about known devices and
+"nmcli connection show" to get an overview on active connection profiles.
+
+Consult nmcli(1) and nmcli-examples(7) manual pages for complete usage details.
